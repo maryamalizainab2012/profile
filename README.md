@@ -52,15 +52,6 @@ I work with **Python, Artificial Intelligence, Machine Learning, and Deep Learni
 * 🚀 Create innovative AI-related projects and solutions
 * 💡 Build practical AI applications that solve real-world problems
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maryamalizainab2012&show_icons=true&theme=tokyonight&cache_seconds=86400)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maryamalizainab2012&layout=compact&theme=tokyonight&cache_seconds=86400)
-## 📈 Contribution Graph
-
-[![Maryam's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=maryamalizainab2012&theme=tokyo-night)](https://github.com/maryamalizainab2012)
-
 ##  Profile Visitors
 
 ![Profile Views](https://komarev.com/ghpvc/?username=maryamalizainab2012&color=blue&style=flat-square)
