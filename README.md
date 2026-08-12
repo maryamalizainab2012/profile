@@ -58,14 +58,6 @@ I work with **Python, Artificial Intelligence, Machine Learning, and Deep Learni
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maryamalizainab2012&layout=compact&theme=tokyonight)
 
-## 🔥 GitHub Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=maryamalizainab2012&theme=tokyonight)](https://git.io/streak-stats)
-
-## 🏆 GitHub Trophies
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=maryamalizainab2012&theme=tokyonight&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
 ## 📈 Contribution Graph
 
 [![Maryam's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=maryamalizainab2012&theme=tokyo-night)](https://github.com/maryamalizainab2012)
